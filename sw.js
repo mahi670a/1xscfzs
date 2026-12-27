@@ -1,6 +1,6 @@
 // JournalMe service worker — full offline shell (app, fonts, icons and libraries)
 // Whenever any local asset changes, bump VERSION here and the ?v= query strings in the HTML files.
-const VERSION = 'journalme-v17.1';
+const VERSION = 'journalme-v17.1-qc';
 
 const FONT_WEIGHTS = ['Thin', 'ExtraLight', 'Light', 'Regular', 'Medium', 'SemiBold', 'Bold', 'ExtraBold', 'Black'];
 const VAZIRMATN = FONT_WEIGHTS.map(w => `fonts/webfonts/Vazirmatn-${w}.woff2`);
@@ -15,7 +15,7 @@ const CORE = [
   'calculator/calc.css?v=17.1',
   'fonts/fonts.css?v=17.1',
   'vendor/fontawesome/css/all.min.css?v=17.1',
-  'fees.js?v=17.1', 'script.js?v=17.1', 'sync.js?v=17.1',
+  'quickcalc.js?v=17.1', 'fees.js?v=17.1', 'script.js?v=17.1', 'sync.js?v=17.1',
   'manifest.json',
   // third-party libraries, now self-hosted
   'vendor/chart.umd.min.js?v=17.1',
